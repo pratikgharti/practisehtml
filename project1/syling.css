@@ -1,0 +1,130 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: brown;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.card {
+  width: 800px;
+  height: 420px;
+  background: white;
+  border-radius: 20px;
+  display: flex;
+  color: black;
+  overflow: hidden;
+}
+
+.image-section {
+  width: 50%;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.circle {
+  width: 280px;
+  height: 280px;
+  background: orange;
+  border-radius: 50%;
+  position: absolute;
+}
+
+.image-section img {
+  width: 320px;
+  position: relative;
+  z-index: 1;
+  transform: rotate(-20deg);
+}
+.details {
+  width: 50%;
+  padding: 40px;
+}
+
+.brand {
+  color: orange;
+  font-size: 14px;
+}
+
+.collection {
+  font-size: 13px;
+  opacity: 0.7;
+  margin-bottom: 10px;
+}
+
+.details h2 {
+  margin: 15px 0;
+}
+
+.price {
+  margin: 15px 0;
+}
+
+.price .new {
+  text-decoration: line-through;
+  opacity: 0.6;
+  margin-right: 15px;
+}
+
+.price .old {
+  font-size: 22px;
+  color: orange;
+}
+
+.colors {
+  display: flex;
+  gap: 10px;
+  margin: 15px 0;
+}
+
+.dot {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.black { background: black; }
+.blue { background: blue; }
+.red { background: red; }
+
+.buttons {
+  margin-top: 20px;
+}
+
+button {
+  padding: 12px 22px;
+  border: 1px solid whitesmoke;
+  border-radius: 100px;
+  font-weight: bold;
+}
+button:hover{
+    background: black;
+    color: white;
+}
+
+
+.buy {
+  background: orange;
+  border: 1px solid whitesmoke;
+  color: black;
+}
+
+.cart {
+  background: orange;
+  border: 1px solid whitesmoke;
+  color: black;
+}
+.cart:hover{
+    background: black;
+    color: white;
+}
